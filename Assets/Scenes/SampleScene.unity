@@ -205,8 +205,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.3116855, y: 0.63600045, z: -0.31337252, w: -0.63257664}
-  m_LocalPosition: {x: 21.274426, y: 21.845158, z: 0.5064952}
+  m_LocalRotation: {x: 0.18008018, y: -0.81753933, z: 0.4197235, w: 0.35076034}
+  m_LocalPosition: {x: 36.03975, y: 48.36212, z: 39.80324}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -482,7 +482,7 @@ Transform:
   m_GameObject: {fileID: 530967238}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.84, y: 1, z: -0.29}
+  m_LocalPosition: {x: 16.8, y: 1, z: -0.29}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -523,6 +523,7 @@ GameObject:
   - component: {fileID: 563124548}
   - component: {fileID: 563124547}
   - component: {fileID: 563124546}
+  - component: {fileID: 563124551}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -643,6 +644,31 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &563124551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 563124545}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8663e192e39a7343aba649ffb127a00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  target: {fileID: 530967242}
+  patrolPoints:
+  - {fileID: 1892506276}
+  - {fileID: 1594598868}
+  - {fileID: 1414097636}
+  - {fileID: 1394661153}
+  - {fileID: 604073245}
+  - {fileID: 1861002422}
+  - {fileID: 774187391}
+  detectionRange: 10
+  loseRange: 14
+  waypointTolerance: 1
+  idleAtWaypointSeconds: 1
 --- !u!1 &604073244
 GameObject:
   m_ObjectHideFlags: 0
@@ -668,7 +694,7 @@ Transform:
   m_GameObject: {fileID: 604073244}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.49, y: 0, z: -7.91}
+  m_LocalPosition: {x: 0.7, y: 0, z: -24.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -699,7 +725,7 @@ Transform:
   m_GameObject: {fileID: 774187390}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -11.98, y: 0, z: -0.28}
+  m_LocalPosition: {x: -23.4, y: 0, z: -5.6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -810,7 +836,7 @@ Transform:
   m_GameObject: {fileID: 1414097635}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.7, y: 0, z: -10.28}
+  m_LocalPosition: {x: -19.3, y: 0, z: -20.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -841,7 +867,7 @@ Transform:
   m_GameObject: {fileID: 1594598867}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -11.39, y: 0, z: 6.96}
+  m_LocalPosition: {x: -18.3, y: 0, z: 17.4}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -936,7 +962,7 @@ Transform:
   m_GameObject: {fileID: 1861002421}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 11.28, y: 0, z: 6.61}
+  m_LocalPosition: {x: -12.6, y: 0, z: 24.4}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -967,7 +993,7 @@ Transform:
   m_GameObject: {fileID: 1892506275}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.94, y: 0, z: 7.51}
+  m_LocalPosition: {x: -22.2, y: 0, z: 8.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1077,7 +1103,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3.324005, y: 3.324005, z: 3.324005}
+  m_LocalScale: {x: 6.72608, y: 6.72608, z: 6.72608}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
